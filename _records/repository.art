@@ -34,24 +34,11 @@
 
 **PackageFile:** package.json
 
-**Dependencies:**
+**Dependency Set:**
 
-- Runtime:
-  - TBD
-- Dev:
-  - TBD
+- Dependency Set: Root Tools
+- Dependency Set: Root TS
+- Dependency Set: Root Lint
+- Dependency Set: Root Vite
 
-**Scripts:**
-
-- Package Script Set: Root Lifecycle
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: Project Root
-- Scaffolder Files: Project Lefthook
-- Scaffolder Files: Project Package Json
-- Scaffolder Files: Project README
-- Scaffolder Files: Project Tsconfig
-- Scaffolder Files: Project Turbo
-
-**License:** License: Noodlestan 2026 MIT
+**License:** License: Noodlestan 2025 MIT
