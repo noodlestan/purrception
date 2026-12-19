@@ -1,0 +1,31 @@
+# Module
+
+## Package: Lang TS
+
+**Purpose:** Purrception lightweight AST for Typescript. Definitions and helpers.
+
+**Description:** Purrception lightweight AST for Typescript. Definitions and helpers.
+
+**Owner:** Project: Purrception
+
+**Namespace:** Namespace: Purrception
+
+**Author:** Noodlestan Collective
+
+**Path:** `libs/lang-ts/`
+
+**Canonical Name:** `@purrception/lang-ts`
+
+**Private:** `false`
+
+**Keywords:**
+
+- library
+- typescript
+- language
+- metadata
+- extraction
+- source-code
+- heuristics
+
+**License:** License: Noodlestan 2025 MIT

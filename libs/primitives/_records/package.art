@@ -1,0 +1,31 @@
+# Module
+
+## Package: Primitives
+
+**Purpose:** Purrception core types.
+
+**Description:** Purrception core types.
+
+**Owner:** Project: Purrception
+
+**Namespace:** Namespace: Purrception
+
+**Author:** Noodlestan Collective
+
+**Path:** `libs/primitives/`
+
+**Canonical Name:** `@purrception/primitives`
+
+**Private:** `false`
+
+**Keywords:**
+
+- library
+- primitives
+- schemas
+- metadata
+- extraction
+- source-code
+- heuristics
+
+**License:** License: Noodlestan 2025 MIT

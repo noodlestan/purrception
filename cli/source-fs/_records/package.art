@@ -1,0 +1,30 @@
+# Module
+
+## Package: Source FS
+
+**Purpose:** Purrception tools for extracting entities from file systems.
+
+**Description:** Purrception tools for extracting entities from file systems.
+
+**Owner:** Project: Purrception
+
+**Namespace:** Namespace: Purrception
+
+**Author:** Noodlestan Collective
+
+**Path:** `cli/source-fs/`
+
+**Canonical Name:** `@purrception/source-fs`
+
+**Private:** `false`
+
+**Keywords:**
+
+- cli
+- file-system
+- metadata
+- extraction
+- source-code
+- heuristics
+
+**License:** License: Noodlestan 2025 MIT

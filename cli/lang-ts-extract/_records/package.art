@@ -1,0 +1,30 @@
+# Module
+
+## Package: Lang TS Extract
+
+**Purpose:** Purrception extractor for the Typescript Language
+
+**Description:** Purrception extractor for the Typescript Language
+
+**Owner:** Project: Purrception
+
+**Namespace:** Namespace: Purrception
+
+**Author:** Noodlestan Collective
+
+**Path:** `cli/lang-ts-extract/`
+
+**Canonical Name:** `@purrception/lang-ts-extract`
+
+**Private:** `false`
+
+**Keywords:**
+
+- cli
+- typescript
+- metadata
+- extraction
+- source-code
+- heuristics
+
+**License:** License: Noodlestan 2025 MIT
