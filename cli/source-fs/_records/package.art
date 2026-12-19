@@ -2,7 +2,7 @@
 
 ## Package: Source FS
 
-**Purpose:** Purrception tools for extracting entities from file systems.
+**Purpose:** Provide filesystem traversal and watching to discover entities for extraction.
 
 **Description:** Purrception tools for extracting entities from file systems.
 

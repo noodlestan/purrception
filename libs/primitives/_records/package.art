@@ -2,7 +2,7 @@
 
 ## Package: Primitives
 
-**Purpose:** Purrception core types.
+**Purpose:** Provide core types for modelling entities in Purrception extraction pipelines.
 
 **Description:** Purrception core types.
 
