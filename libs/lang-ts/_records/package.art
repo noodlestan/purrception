@@ -2,9 +2,9 @@
 
 ## Package: Lang TS
 
-**Purpose:** Provide lightweight TypeScript AST definitions and helpers for declarations, JSDoc and type expressions.
+**Purpose:** Define a lightweight TypeScript AST: declarations, JSDoc, types.
 
-**Description:** Purrception lightweight AST for Typescript. Definitions and helpers.
+**Description:** Lightweight AST for TypeScript: definitions and helpers for declarations, JSDoc and type expressions.
 
 **Owner:** Project: Purrception
 

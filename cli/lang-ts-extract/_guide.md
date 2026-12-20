@@ -1,6 +1,6 @@
 # Lang TS Extract
 
-The `@purrception/lang-ts-extract` package provides an extractor for the TypeScript language.
+The `@purrception/lang-ts-extract` package provides lightweight and portable AST trees of declarations and JSDoc annotations.
 
 ## Recommended Reading
 

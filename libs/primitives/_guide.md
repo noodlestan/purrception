@@ -1,6 +1,6 @@
 # Primitives
 
-The `@purrception/primitives` package provides core types for extractors.
+The `@purrception/primitives` package provides core types for Purrception extraction pipelines: DocsTags, DocsData, ImportedSymbol, DeclaredSymbol, LanguageDeclaredSymbol, EntityDataBasePartial, EntityDataBase, EntityExtractContext, EntityExtractResult, AnonymousEntityProcessor, EntityDecorator, and the createEntityPartial helper.
 
 ## Recommended Reading
 

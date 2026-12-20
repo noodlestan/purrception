@@ -1,7 +1,7 @@
 {
   "name": "@purrception/lang-ts",
   "version": "0.1.1",
-  "description": "Purrception lightweight AST for Typescript. Definitions and helpers.",
+  "description": "Lightweight AST for TypeScript: definitions and helpers for declarations, JSDoc and type expressions.",
   "keywords": [
     "library",
     "typescript",

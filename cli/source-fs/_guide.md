@@ -1,6 +1,6 @@
 # Source FS
 
-The `@purrception/source-fs` package provides tools for extracting entities from file systems.
+The `@purrception/source-fs` package provides tools for extracting entities from file systems by traversal and watching.
 
 ## Recommended Reading
 

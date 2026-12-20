@@ -2,7 +2,7 @@
 
 ## Repository: Purrception
 
-**Purpose:** Host and manage the Purrception packages and tools, and their planning artefacts.
+**Purpose:** Host the Purrception packages and tools.
 
 **Description:** Monorepo containing the Purrception roadmap, libraries defining metadata sources and languages, CLI tools for metadata extraction, and their backlogs.
 

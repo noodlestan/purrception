@@ -2,9 +2,9 @@
 
 ## Package: Lang TS Extract
 
-**Purpose:** Extract TypeScript declarations and JSDoc annotations into lightweight Purrception AST trees.
+**Purpose:** Extract TypeScript declarations and JSDoc into portable ASTs.
 
-**Description:** Purrception extractor for the Typescript Language
+**Description:** Generates lightweight and portable AST trees of declarations and JSDoc annotations.
 
 **Owner:** Project: Purrception
 

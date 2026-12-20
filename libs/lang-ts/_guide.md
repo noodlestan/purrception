@@ -1,6 +1,6 @@
 # Lang TS
 
-The `@purrception/lang-ts` package provides a lightweight AST for TypeScript: definitions and helpers.
+The `@purrception/lang-ts` package provides lightweight AST for TypeScript: definitions and helpers for declarations, JSDoc and type expressions.
 
 ## Recommended Reading
 

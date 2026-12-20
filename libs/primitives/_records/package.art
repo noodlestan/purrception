@@ -2,9 +2,9 @@
 
 ## Package: Primitives
 
-**Purpose:** Provide core types for modelling entities in Purrception extraction pipelines.
+**Purpose:** Model entities for extraction pipelines.
 
-**Description:** Purrception core types.
+**Description:** Core types for Purrception extraction pipelines: DocsTags, DocsData, ImportedSymbol, DeclaredSymbol, LanguageDeclaredSymbol, EntityDataBasePartial, EntityDataBase, EntityExtractContext, EntityExtractResult, AnonymousEntityProcessor, EntityDecorator, and the createEntityPartial helper.
 
 **Owner:** Project: Purrception
 

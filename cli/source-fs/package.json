@@ -1,7 +1,7 @@
 {
   "name": "@purrception/source-fs",
   "version": "0.1.1",
-  "description": "Purrception tools for extracting entities from file systems.",
+  "description": "Tools for extracting entities from file systems by traversal and watching.",
   "keywords": [
     "cli",
     "file-system",

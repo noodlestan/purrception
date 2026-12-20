@@ -2,9 +2,9 @@
 
 ## Package: Source FS
 
-**Purpose:** Provide filesystem traversal and watching to discover entities for extraction.
+**Purpose:** Traverse and watch filesystems to discover entities.
 
-**Description:** Purrception tools for extracting entities from file systems.
+**Description:** Tools for extracting entities from file systems by traversal and watching.
 
 **Owner:** Project: Purrception
 
