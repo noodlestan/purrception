@@ -148,14 +148,14 @@ Execution occurs from `$WORKSPACE/`; package work is performed in the Purrceptio
 
 ## Items:
 
-| Iteration / Instructions                                                                     | Status  |
-| -------------------------------------------------------------------------------------------- | ------- |
-| Iteration: Establish Extract Test Harness `./instructions/establish-extract-test-harness.md` | `READY` |
-| Iteration: Split Type Declaration Guards `./instructions/split-type-declaration-guards.md`   | `READY` |
-| Iteration: Plumb Declaration JSDoc `./instructions/plumb-declaration-jsdoc.md`               | `READY` |
-| Iteration: Add Constant Model `./instructions/add-constant-model.md`                         | `READY` |
-| Iteration: Extract Constants `./instructions/extract-constants.md`                           | `READY` |
-| Iteration: Release Purrception Packages `./instructions/release-purrception-packages.md`     | `READY` |
+| Iteration / Instructions                                                                     | Status |
+| -------------------------------------------------------------------------------------------- | ------ |
+| Iteration: Establish Extract Test Harness `./instructions/establish-extract-test-harness.md` | `DONE` |
+| Iteration: Split Type Declaration Guards `./instructions/split-type-declaration-guards.md`   | `DONE` |
+| Iteration: Plumb Declaration JSDoc `./instructions/plumb-declaration-jsdoc.md`               | `DONE` |
+| Iteration: Add Constant Model `./instructions/add-constant-model.md`                         | `DONE` |
+| Iteration: Extract Constants `./instructions/extract-constants.md`                           | `DONE` |
+| Iteration: Release Purrception Packages `./instructions/release-purrception-packages.md`     | `DONE` |
 
 ### Iteration: Establish Extract Test Harness
 
@@ -184,9 +184,9 @@ Execution occurs from `$WORKSPACE/`; package work is performed in the Purrceptio
 
 #### Commits:
 
-| ID                               | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| -------------------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `establish-extract-test-harness` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                               | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| -------------------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `establish-extract-test-harness` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `292918f` | `COMMITTED` |
 
 ##### Commit: `establish-extract-test-harness`
 
@@ -228,9 +228,9 @@ test(lang-ts-extract): Establish test harness and fixtures.
 
 #### Commits:
 
-| ID                              | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| ------------------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `split-type-declaration-guards` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                              | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| ------------------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `split-type-declaration-guards` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `3c00210` | `COMMITTED` |
 
 ##### Commit: `split-type-declaration-guards`
 
@@ -271,9 +271,9 @@ build(lang-ts): Include interfaces in isTypeDeclaration and add alias guard.
 
 #### Commits:
 
-| ID                        | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| ------------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `plumb-declaration-jsdoc` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                        | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| ------------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `plumb-declaration-jsdoc` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `efe8023` | `COMMITTED` |
 
 ##### Commit: `plumb-declaration-jsdoc`
 
@@ -314,9 +314,9 @@ fix(lang-ts-extract): Preserve JSDoc on interface and typed arrow declarations.
 
 #### Commits:
 
-| ID                   | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| -------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `add-constant-model` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                   | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| -------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `add-constant-model` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `fa1687c` | `COMMITTED` |
 
 ##### Commit: `add-constant-model`
 
@@ -361,9 +361,9 @@ build(lang-ts): Add constant declaration kind.
 
 #### Commits:
 
-| ID                  | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| ------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `extract-constants` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                  | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| ------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `extract-constants` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `78fbe8c` | `COMMITTED` |
 
 ##### Commit: `extract-constants`
 
@@ -407,10 +407,10 @@ build(lang-ts-extract): Extract constants from constants files.
 
 #### Commits:
 
-| ID                        | Repository / Checkout / Branch        | Policy   | Hash  | Status     |
-| ------------------------- | ------------------------------------- | -------- | ----- | ---------- |
-| `release-lang-ts`         | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
-| `release-lang-ts-extract` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | (TBD) | `AUTHORED` |
+| ID                        | Repository / Checkout / Branch        | Policy   | Hash      | Status      |
+| ------------------------- | ------------------------------------- | -------- | --------- | ----------- |
+| `release-lang-ts`         | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `48024aa` | `COMMITTED` |
+| `release-lang-ts-extract` | Purrception / `$PURRCEPTION` / `main` | `NOPUSH` | `722006a` | `COMMITTED` |
 
 ##### Commit: `release-lang-ts`
 
