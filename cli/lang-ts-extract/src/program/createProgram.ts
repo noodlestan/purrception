@@ -3,6 +3,7 @@ import type { ImportedSymbol } from '@purrception/primitives';
 
 import {
 	extractComponentsFromProgram,
+	extractConstantsFromProgram,
 	extractFunctionsFromProgram,
 	extractImportsFromProgram,
 	extractTypesFromProgram,
@@ -76,6 +77,17 @@ export async function createProgram(
 		return nested.flat();
 	}
 
+	function extractConstants(files?: string | string[]) {
+		const includeFiles = arguments.length ? files : Object.keys(programMap);
+		if (includeFiles === undefined) {
+			throw new Error(`extractConstants() called with indefined at ${ctx.path}`);
+		}
+
+		const programs = getPrograms(includeFiles);
+		const nested = programs.map(p => extractConstantsFromProgram(p));
+		return nested.flat();
+	}
+
 	function extractImportMap(files?: string | string[]) {
 		const includeFiles = arguments.length ? files : Object.keys(programMap);
 		if (includeFiles === undefined) {
@@ -129,6 +141,7 @@ export async function createProgram(
 		extractComponents,
 		extractFunctions,
 		extractTypes,
+		extractConstants,
 		extractImportedSymbols,
 		indexDeclaredSymbols,
 	};

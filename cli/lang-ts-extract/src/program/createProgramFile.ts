@@ -7,6 +7,7 @@ import { getFileJsDoc } from '../jsdoc/index.js';
 import {
 	getExportMap,
 	getImportMap,
+	getProgramConstants,
 	getProgramFunctions,
 	getProgramTypes,
 } from './helpers/index.js';
@@ -53,6 +54,7 @@ export async function createProgramFile(
 		docs: () => getFileJsDoc(sourceFile),
 		types: () => getProgramTypes(sourceFile),
 		functions: () => getProgramFunctions(sourceFile),
+		constants: () => getProgramConstants(sourceFile),
 		exportsMap,
 		importsMap: () => getImportMap(path.join(ctx.path, filename), sourceFile),
 	};

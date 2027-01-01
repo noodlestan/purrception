@@ -1,5 +1,6 @@
 import type {
 	ComponentDeclaration,
+	ConstantDeclaration,
 	Declaration,
 	FunctionDeclaration,
 	FunctionLikeDeclaration,
@@ -23,6 +24,7 @@ export type ProgramFileAPI = {
 	docs: () => JsDocData | undefined;
 	types: () => (ts.TypeAliasDeclaration | ts.InterfaceDeclaration)[];
 	functions: () => FunctionLikeDeclaration[];
+	constants: () => ts.VariableDeclaration[];
 	exportsMap: () => Map<ts.Node, string>;
 	importsMap: () => Map<string, ImportedSymbol>;
 };
@@ -33,6 +35,7 @@ export type ProgramAPI = {
 	extractComponents: (files?: string | string[]) => ComponentDeclaration[];
 	extractFunctions: (files?: string | string[]) => FunctionDeclaration[];
 	extractTypes: (files?: string | string[]) => TypeDeclaration[];
+	extractConstants: (files?: string | string[]) => ConstantDeclaration[];
 	extractImportedSymbols: (files?: string | string[]) => Record<string, ImportedSymbol>;
 	indexDeclaredSymbols: (...args: Declaration[][]) => Record<string, Declaration>;
 };

@@ -23,12 +23,15 @@ export function getExportMap(
 				map.set(decl, name);
 				continue;
 			}
-			if (
-				ts.isVariableDeclaration(decl) &&
-				decl.initializer &&
-				(ts.isArrowFunction(decl.initializer) || ts.isFunctionExpression(decl.initializer))
-			) {
-				map.set(decl.initializer, name);
+			if (ts.isVariableDeclaration(decl)) {
+				if (
+					decl.initializer &&
+					(ts.isArrowFunction(decl.initializer) || ts.isFunctionExpression(decl.initializer))
+				) {
+					map.set(decl.initializer, name);
+					continue;
+				}
+				map.set(decl, name);
 				continue;
 			}
 		}

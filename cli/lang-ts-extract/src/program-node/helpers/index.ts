@@ -2,6 +2,7 @@
 export * from './addChildrenToComponentProps.js';
 export * from './extractArrayTypeNode.js';
 export * from './extractConditionalTypeNode.js';
+export * from './extractConstantType.js';
 export * from './extractExportedName.js';
 export * from './extractFunctionParams.js';
 export * from './extractFunctionReturns.js';
@@ -23,5 +24,6 @@ export * from './extractTypeExpression.js';
 export * from './extractTypeRef.js';
 export * from './extractUnionTypeNode.js';
 export * from './extractVariableFunctionType.js';
+export * from './isConstantName.js';
 export * from './isExportedDeclaration.js';
 export * from './throwUnsupportedNodeError.js';

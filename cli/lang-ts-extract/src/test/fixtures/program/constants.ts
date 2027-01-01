@@ -2,6 +2,9 @@ import type { ParserFactory } from './functions.js';
 
 /**
  * Block type names.
+ *
+ * @template T Block type.
+ * @deprecated Use TYPED_TYPES instead.
  */
 export const BLOCK_TYPES = new Set(['paragraph', 'code']);
 

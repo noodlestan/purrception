@@ -9,7 +9,8 @@ export function isExportedDeclaration(
 		| ts.FunctionExpression
 		| ts.FunctionDeclaration
 		| ts.TypeAliasDeclaration
-		| ts.InterfaceDeclaration,
+		| ts.InterfaceDeclaration
+		| ts.VariableDeclaration,
 ): boolean {
 	if (ts.isTypeAliasDeclaration(node) || ts.isInterfaceDeclaration(node)) {
 		return !!node.modifiers?.some(m => m.kind === ts.SyntaxKind.ExportKeyword);
