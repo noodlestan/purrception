@@ -12,7 +12,7 @@ import type {
 
 export type FunctionLikeDeclaration = ts.FunctionDeclaration | ts.VariableStatement;
 
-export type DeclarationKind = 'type' | 'interface' | 'function' | 'component';
+export type DeclarationKind = 'type' | 'interface' | 'function' | 'component' | 'constant';
 
 export type DeclarationBranded = LanguageDeclaredSymbol<'@purrception/lang-ts'>;
 
@@ -44,8 +44,20 @@ export type ComponentDeclaration = DeclarationBase<'component'> & {
 	node: ComponentNode;
 };
 
+export type ConstantTypeNode = JsDocData & {
+	type: TypeExpressionNode;
+};
+
+export type ConstantDeclaration = DeclarationBase<'constant'> & {
+	node: ConstantTypeNode;
+};
+
 export type Declaration =
-	TypeExpressionDeclaration | InterfaceDeclaration | FunctionDeclaration | ComponentDeclaration;
+	| TypeExpressionDeclaration
+	| InterfaceDeclaration
+	| FunctionDeclaration
+	| ComponentDeclaration
+	| ConstantDeclaration;
 
 export type TypeDeclaration = TypeExpressionDeclaration | InterfaceDeclaration;
 
