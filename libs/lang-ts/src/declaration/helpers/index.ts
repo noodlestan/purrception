@@ -2,4 +2,5 @@
 export * from './isComponentDeclaration.js';
 export * from './isFunctionDeclaration.js';
 export * from './isInterfaceDeclaration.js';
+export * from './isTypeAliasDeclaration.js';
 export * from './isTypeDeclaration.js';

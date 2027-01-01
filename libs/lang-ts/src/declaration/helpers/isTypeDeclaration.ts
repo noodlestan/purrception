@@ -8,6 +8,6 @@ export function isTypeDeclaration(dec?: DeclaredSymbol): dec is TypeDeclaration 
 		typeof dec !== 'undefined' &&
 		dec.lang === PurrceptionLanguageId &&
 		'kind' in dec &&
-		dec.kind === 'type'
+		(dec.kind === 'type' || dec.kind === 'interface')
 	);
 }

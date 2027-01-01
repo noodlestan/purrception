@@ -1,4 +1,4 @@
-import { isInterfaceDeclaration, isTypeDeclaration } from '../../../declaration/index.js';
+import { isTypeDeclaration } from '../../../declaration/index.js';
 import { type TypeExpressionNode, type TypeRefNode, isBuiltInToken } from '../../../node/index.js';
 import { resolveTypeDeclaration } from '../../resolveTypeDeclaration.js';
 import type { ResolveTypeContext } from '../../types.js';
@@ -32,7 +32,7 @@ export function resolveTypeRefNode(
 		return node;
 	}
 
-	if (!isTypeDeclaration(type) && !isInterfaceDeclaration(type)) {
+	if (!isTypeDeclaration(type)) {
 		console.warn(`Invalid type reference: ${targetType}.`, type);
 		return node;
 	}
