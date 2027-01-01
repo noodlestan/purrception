@@ -58,6 +58,21 @@ describe('extractFunctionsFromProgram', () => {
 		expect(typed?.node).toMatchObject({ kind: 'ref', ref: 'ParserFactory' });
 	});
 
+	it('WHEN extracting a typed arrow const THEN preserves its JSDoc description, template tags, and tags', async () => {
+		const program = await createFixtureProgram(['functions.ts']);
+
+		const functions = extractFunctionsFromProgram(program.files['functions.ts']);
+		const typed = functions.find(fn => fn.name === 'typed');
+
+		expect(typed?.node).toMatchObject({
+			kind: 'ref',
+			ref: 'ParserFactory',
+			description: 'Creates a typed parser.',
+			templateTags: { T: 'Parser type.' },
+			tags: { deprecated: 'Use plain instead.' },
+		});
+	});
+
 	it('WHEN extracting a function with JSDoc tags THEN captures param, returns, and other tags', async () => {
 		const program = await createFixtureProgram(['functions.ts']);
 

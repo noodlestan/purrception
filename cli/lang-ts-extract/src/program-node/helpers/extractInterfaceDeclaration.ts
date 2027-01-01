@@ -1,4 +1,8 @@
-import { type InterfaceDeclaration, PurrceptionLanguageId } from '@purrception/lang-ts';
+import {
+	type InterfaceDeclaration,
+	type JsDocData,
+	PurrceptionLanguageId,
+} from '@purrception/lang-ts';
 import ts from 'typescript';
 
 import type { ProgramFileAPI } from '../../program/index.js';
@@ -12,7 +16,9 @@ export function extractInterfaceDeclaration(
 	programFile: ProgramFileAPI,
 	name: string,
 	declaration: ts.InterfaceDeclaration,
+	jsDoc: JsDocData,
 ): InterfaceDeclaration {
+	const { description, templateTags, tags } = jsDoc;
 	const generic = extractNodeGenerics(declaration);
 	const object = extractObjectLiteralTypeNode(declaration);
 
@@ -27,6 +33,9 @@ export function extractInterfaceDeclaration(
 		kind: 'interface',
 		private: !isExportedDeclaration(programFile, declaration),
 		node: {
+			description,
+			templateTags,
+			tags,
 			generic,
 			heritage: extended,
 			members: object.members,

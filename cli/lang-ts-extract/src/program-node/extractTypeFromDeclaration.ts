@@ -26,7 +26,7 @@ export function extractTypeFromDeclaration(
 	const { description, templateTags, tags } = jsDoc;
 
 	if (ts.isInterfaceDeclaration(declaration)) {
-		return extractInterfaceDeclaration(programFile, name, declaration);
+		return extractInterfaceDeclaration(programFile, name, declaration, jsDoc);
 	}
 
 	const base = extractTypeExpression(declaration);

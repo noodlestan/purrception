@@ -105,18 +105,25 @@ export function extractFunctionFromDeclaration(
 	const params = extractFunctionParams(signatureNode.parameters, jsDoc);
 	const returns = extractFunctionReturns(signatureNode.type, jsDoc);
 
-	const node = type ?? {
-		kind: 'function',
-		generic,
-		params,
-		returns,
-		description,
-		templateTags,
-		tags,
-		// WIP These need to merged into params and returns structures? at extact time?
-		paramTags,
-		returnsTag,
-	};
+	const node = type
+		? {
+				...type,
+				description,
+				templateTags,
+				tags,
+			}
+		: {
+				kind: 'function' as const,
+				generic,
+				params,
+				returns,
+				description,
+				templateTags,
+				tags,
+				// WIP These need to merged into params and returns structures? at extact time?
+				paramTags,
+				returnsTag,
+			};
 
 	return {
 		at: programFile.filepath,

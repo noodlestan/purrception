@@ -32,6 +32,17 @@ describe('extractTypesFromProgram', () => {
 		expect(sample?.node.members.name?.description).toBe('Display name.');
 	});
 
+	it('WHEN extracting an interface THEN preserves its JSDoc description, template tags, and tags', async () => {
+		const program = await createFixtureProgram(['types.ts']);
+
+		const types = extractTypesFromProgram(program.files['types.ts']);
+		const sample = types.find(type => type.name === 'Sample');
+
+		expect(sample?.node.description).toBe('Sample entity used to exercise interface extraction.');
+		expect(sample?.node.templateTags).toEqual({ T: 'Sample item type.' });
+		expect(sample?.node.tags).toEqual({ deprecated: 'Use Alias instead.' });
+	});
+
 	it('WHEN extracting rich type forms THEN returns every expected type name', async () => {
 		const program = await createFixtureProgram(['types.ts']);
 

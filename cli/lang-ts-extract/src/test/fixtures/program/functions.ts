@@ -26,6 +26,9 @@ export const plain = (input: string): Parsed => ({ value: input.length });
 
 /**
  * Creates a typed parser.
+ *
+ * @template T Parser type.
+ * @deprecated Use plain instead.
  */
 export const typed: ParserFactory = () => ({ name: 'typed' });
 

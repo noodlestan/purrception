@@ -7,6 +7,9 @@ export type Base = {
 
 /**
  * Sample entity used to exercise interface extraction.
+ *
+ * @template T Sample item type.
+ * @deprecated Use Alias instead.
  */
 export interface Sample<T> extends Base {
 	/** Display name. */
